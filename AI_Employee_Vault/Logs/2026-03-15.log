@@ -1,0 +1,226 @@
+2026-03-15 15:21:02,597 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-15 15:21:02,597 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-15 15:21:02,598 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-03-15 15:21:02,600 - FilesystemWatcher - INFO - Watching for new files...
+2026-03-15 15:21:02,601 - FilesystemWatcher - ERROR - Fatal error: name 'time' is not defined
+2026-03-15 15:22:14,021 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-15 15:22:14,021 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-15 15:22:14,021 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-03-15 15:22:14,040 - FilesystemWatcher - INFO - Watching for new files...
+2026-03-15 15:22:24,662 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_152224_test_file2.md
+2026-03-15 15:37:32,168 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_153732_test_fix.md
+2026-03-15 15:42:38,836 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-15 15:42:38,836 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-15 15:42:38,837 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-03-15 15:42:38,838 - FilesystemWatcher - INFO - Watching for new files...
+2026-03-15 15:45:02,232 - FilesystemWatcher - INFO - Error processing file testing_filee.md: [Errno 13] Permission denied: 'AI_Employee_Vault\\Needs_Action\\FILE_20260315_154502_testing_filee.md'
+2026-03-15 15:45:02,233 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_154502_testing_filee.md
+2026-03-15 15:47:42,801 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-15 15:58:49 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 15:58:49 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 15:58:49 - Orchestrator - INFO - Auto mode: False
+2026-03-15 15:58:49 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 15:58:49 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 15:58:49 - Orchestrator - INFO - Qwen Code command not found
+2026-03-15 15:58:49 - Orchestrator - INFO - ERROR: Qwen Code is not installed or not in PATH
+2026-03-15 15:58:49 - Orchestrator - INFO - Install with: npm install -g @anthropic/claude-code
+2026-03-15 15:58:49 - Orchestrator - INFO - Failed to process tasks
+2026-03-15 15:58:49 - Orchestrator - INFO - Cycle complete. Processed 0 task(s)
+2026-03-15 15:59:34 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 15:59:34 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 15:59:34 - Orchestrator - INFO - Auto mode: False
+2026-03-15 15:59:34 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 15:59:34 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 15:59:36 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 15:59:36 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 15:59:36 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:00:05 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:00:05 - Orchestrator - INFO - Output: I've processed the file. Here's the summary:
+
+**Task: FILE_20260315_154502_testing_filee.md**
+
+| Field | Value |
+|-------|-------|
+| **Type** | File Drop |
+| **Original File** | `Inbox/testing_filee.m...
+2026-03-15 16:00:05 - Orchestrator - INFO - Processed 1 task(s)
+2026-03-15 16:00:05 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:00:05 - Orchestrator - INFO - Cycle complete. Processed 1 task(s)
+2026-03-15 16:10:59 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:10:59 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:10:59 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:10:59 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:10:59 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 16:11:01 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:11:01 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:11:01 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:11:40 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:11:40 - Orchestrator - INFO - Processed 1 task(s)
+2026-03-15 16:11:40 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:11:40 - Orchestrator - INFO - Cycle complete. Processed 1 task(s)
+2026-03-15 16:13:22 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:13:22 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:13:22 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:13:22 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:13:22 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 16:13:24 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:13:24 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:13:24 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:14:05 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:14:05 - Orchestrator - INFO - Output: I don't have permission to modify files. Here's what I found and recommend:
+
+## Task Processing Summary
+
+**File:** `Needs_Action/FILE_20260315_154502_testing_filee.md`
+
+| Field | Value |
+|-------|----...
+2026-03-15 16:14:05 - Orchestrator - INFO - Processed 1 task(s)
+2026-03-15 16:14:05 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:14:05 - Orchestrator - INFO - Cycle complete. Processed 1 task(s)
+2026-03-15 16:15:22 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:15:22 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:15:22 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:15:22 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:15:22 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 16:15:24 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:15:24 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:15:24 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:16:02 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:16:02 - Orchestrator - INFO - Output: I don't have write permissions either. Here's the summary:
+
+## Task Processing Summary
+
+**File Found:** `Needs_Action/FILE_20260315_154502_testing_filee.md`
+
+**Analysis:** This is a test file dropped ...
+2026-03-15 16:16:02 - Orchestrator - INFO - Processed 1 task(s)
+2026-03-15 16:16:02 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:16:02 - Orchestrator - INFO - Cycle complete. Processed 1 task(s)
+2026-03-15 16:18:40 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:18:40 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:18:40 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:18:40 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:18:40 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 16:18:42 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:18:42 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:18:42 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:19:24 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:19:24 - Orchestrator - INFO - Output: Permission declined for file operations. Here's the summary:
+
+## Task Summary
+
+**File:** `Needs_Action/FILE_20260315_154502_testing_filee.md`
+
+**Analysis:**
+- This is a test file dropped by the File S...
+2026-03-15 16:19:24 - Orchestrator - INFO - Analyzed 1 task(s)
+2026-03-15 16:19:25 - Orchestrator - INFO - Moved FILE_20260315_154502_testing_filee.md to Done/
+2026-03-15 16:19:25 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:19:25 - Orchestrator - INFO - Cycle complete. Processed 1 task(s)
+2026-03-15 16:32:34 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:32:34 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:32:34 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:32:34 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:32:34 - Orchestrator - INFO - No pending tasks found
+2026-03-15 16:32:34 - Orchestrator - INFO - Cycle complete. Processed 0 task(s)
+2026-03-15 16:32:35,071 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_163235_verify_task.md
+2026-03-15 16:32:49 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:32:49 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:32:49 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:32:49 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:32:49 - Orchestrator - INFO - Found 2 pending task(s)
+2026-03-15 16:32:51 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:32:51 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:32:51 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:33:18 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:33:18 - Orchestrator - INFO - Output: I found 3 items in the `Needs_Action` folder:
+
+## Task Summary
+
+| File | Type | Status |
+|------|------|--------|
+| `FILE_20260315_163235_verify_task.md` | File Drop | Pending |
+| `FILE_20260315_16323...
+2026-03-15 16:33:18 - Orchestrator - INFO - Analyzed 2 task(s)
+2026-03-15 16:33:18 - Orchestrator - INFO - Moved FILE_20260315_163235_verify_task.md to Done/
+2026-03-15 16:33:18 - Orchestrator - INFO - Moved FILE_20260315_163235_verify_task.txt to Done/
+2026-03-15 16:33:18 - Orchestrator - INFO - Moved MANUAL_test_task.md to Done/
+2026-03-15 16:33:18 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:33:18 - Orchestrator - INFO - Cycle complete. Processed 2 task(s)
+2026-03-15 16:37:48,222 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_163748_my_testing_file.md
+2026-03-15 16:38:21,009 - FilesystemWatcher - INFO - Starting FilesystemWatcher
+2026-03-15 16:38:21,010 - FilesystemWatcher - INFO - Vault path: AI_Employee_Vault
+2026-03-15 16:38:21,010 - FilesystemWatcher - INFO - Drop folder: AI_Employee_Vault\Inbox
+2026-03-15 16:38:21,012 - FilesystemWatcher - INFO - Watching for new files...
+2026-03-15 16:39:06,805 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_163906_my_test.md
+2026-03-15 16:39:06,806 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_163906_my_test.md
+2026-03-15 16:39:50 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:39:50 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:39:50 - Orchestrator - INFO - Auto mode: True
+2026-03-15 16:39:50 - Orchestrator - INFO - Starting continuous mode (check interval: 10s)
+2026-03-15 16:39:50 - Orchestrator - INFO - Detected 2 new task(s)
+2026-03-15 16:39:50 - Orchestrator - INFO - Found 2 pending task(s)
+2026-03-15 16:39:52 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:39:52 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:39:52 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:40:33 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:40:33 - Orchestrator - INFO - Output: I can read the files but cannot execute shell commands to move them. Here's the summary:
+
+## Task Processing Summary
+
+**Files Processed:** 2
+
+| File | Type | Action Required |
+|------|------|---------...
+2026-03-15 16:40:33 - Orchestrator - INFO - Analyzed 2 task(s)
+2026-03-15 16:40:33 - Orchestrator - INFO - Moved FILE_20260315_163748_my_testing_file.md to Done/
+2026-03-15 16:40:33 - Orchestrator - INFO - Moved FILE_20260315_163906_my_test.md to Done/
+2026-03-15 16:40:33 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:41:00 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-15 16:41:47,867 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_164147_my_record.md
+2026-03-15 16:41:47,867 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_164147_my_record.md
+2026-03-15 16:42:41 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:42:41 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:42:41 - Orchestrator - INFO - Auto mode: True
+2026-03-15 16:42:41 - Orchestrator - INFO - Starting continuous mode (check interval: 10s)
+2026-03-15 16:42:41 - Orchestrator - INFO - Detected 1 new task(s)
+2026-03-15 16:42:41 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 16:42:43 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:42:43 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:42:43 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:43:19 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:43:19 - Orchestrator - INFO - Output: Permission declined. I've analyzed the file:
+
+**Summary:**
+- **1 file found** in `Needs_Action/`
+- **File:** `FILE_20260315_164147_my_record.md`
+- **Status:** Empty file (0 bytes) - no content to proc...
+2026-03-15 16:43:19 - Orchestrator - INFO - Analyzed 1 task(s)
+2026-03-15 16:43:19 - Orchestrator - INFO - Moved FILE_20260315_164147_my_record.md to Done/
+2026-03-15 16:43:19 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:43:27 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-15 16:43:30,406 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_164330_mytask.md
+2026-03-15 16:43:30,409 - FilesystemWatcher - INFO - Created metadata: FILE_20260315_164330_mytask.md
+2026-03-15 16:43:44,766 - FilesystemWatcher - INFO - FilesystemWatcher stopped by user
+2026-03-15 16:43:48 - Orchestrator - INFO - Orchestrator initialized
+2026-03-15 16:43:48 - Orchestrator - INFO - Vault path: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:43:48 - Orchestrator - INFO - Auto mode: False
+2026-03-15 16:43:48 - Orchestrator - INFO - Running single processing cycle
+2026-03-15 16:43:48 - Orchestrator - INFO - Found 1 pending task(s)
+2026-03-15 16:43:50 - Orchestrator - INFO - Qwen Code found: 0.12.3
+2026-03-15 16:43:50 - Orchestrator - INFO - Running Qwen Code: Read all files in the Needs_Action folder and proc...
+2026-03-15 16:43:50 - Orchestrator - INFO - Working directory: C:\Users\Lenovo\Documents\GitHub\Personal-AI-Employee-FTE\AI_Employee_Vault
+2026-03-15 16:44:31 - Orchestrator - INFO - Qwen Code completed successfully
+2026-03-15 16:44:31 - Orchestrator - INFO - Output: I need permission to modify files. Here's what I found and recommend:
+
+## Task Summary
+
+| File | Type | Content |
+|------|------|---------|
+| `FILE_20260315_164330_mytask.md` | Watcher wrapper | Metad...
+2026-03-15 16:44:31 - Orchestrator - INFO - Analyzed 1 task(s)
+2026-03-15 16:44:31 - Orchestrator - INFO - Moved FILE_20260315_164330_mytask.md to Done/
+2026-03-15 16:44:31 - Orchestrator - INFO - Moved FILE_20260315_164330_mytask.txt to Done/
+2026-03-15 16:44:31 - Orchestrator - INFO - Dashboard updated
+2026-03-15 16:44:31 - Orchestrator - INFO - Cycle complete. Processed 1 task(s)
